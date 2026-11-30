@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-11-30T03:20+00:00",
+ "actualizado": "2026-11-30T06:21+00:00",
  "kpis": {
   "enviables": 1934,
   "dudosos": 180,
   "descartados": 25,
   "programados": 197,
   "enviados": 2676,
-  "aperturas": 1488,
-  "tasa_apertura": 0.5560538116591929,
+  "aperturas": 1489,
+  "tasa_apertura": 0.5564275037369207,
   "rebotes": 33,
   "tasa_rebote": 0.01233183856502242,
   "respuestas": 0
@@ -366,7 +366,7 @@
    "contactos": 195,
    "estado": "Enviada",
    "enviados": 195,
-   "aperturas": 188,
+   "aperturas": 189,
    "clics": 3,
    "rebotes": 1,
    "bajas": 1,

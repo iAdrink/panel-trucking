@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-01T12:21+00:00",
+ "actualizado": "2026-12-01T15:27+00:00",
  "kpis": {
   "enviables": 1934,
   "dudosos": 180,
   "descartados": 25,
-  "programados": 197,
-  "enviados": 2676,
-  "aperturas": 1489,
-  "tasa_apertura": 0.5564275037369207,
-  "rebotes": 33,
-  "tasa_rebote": 0.01233183856502242,
+  "programados": 113,
+  "enviados": 2760,
+  "aperturas": 1502,
+  "tasa_apertura": 0.5442028985507247,
+  "rebotes": 35,
+  "tasa_rebote": 0.012681159420289856,
   "respuestas": 0
  },
  "proximo": {
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "campanas": 2,
-  "contactos": 84
+  "contactos": 17
  },
  "por_dia": [
   {
@@ -738,12 +738,12 @@
    "fecha": "2026-12-01",
    "hora_miami": "7:45",
    "contactos": 51,
-   "estado": "Programada",
-   "enviados": null,
-   "aperturas": null,
-   "clics": null,
-   "rebotes": null,
-   "bajas": null,
+   "estado": "Enviada",
+   "enviados": 51,
+   "aperturas": 9,
+   "clics": 1,
+   "rebotes": 2,
+   "bajas": 0,
    "respuestas": null
   },
   {
@@ -755,12 +755,12 @@
    "fecha": "2026-12-01",
    "hora_miami": "7:40",
    "contactos": 33,
-   "estado": "Programada",
-   "enviados": null,
-   "aperturas": null,
-   "clics": null,
-   "rebotes": null,
-   "bajas": null,
+   "estado": "Enviada",
+   "enviados": 33,
+   "aperturas": 4,
+   "clics": 0,
+   "rebotes": 0,
+   "bajas": 0,
    "respuestas": null
   },
   {
